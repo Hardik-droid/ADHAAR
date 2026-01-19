@@ -7,6 +7,7 @@ backend/__pycache__/
 
 frontend/node_modules/
 frontend/dist/
+frontend/.vite/
 
 api_data_aadhar_biometric/
 api_data_aadhar_demographic/
