@@ -1,0 +1,47 @@
+__pycache__/
+*.py[cod]
+*.log
+
+backend/venv/
+backend/__pycache__/
+
+frontend/node_modules/
+frontend/dist/
+
+api_data_aadhar_biometric/
+api_data_aadhar_demographic/
+api_data_aadhar_enrolment/
+
+*.code-workspace
+Thumbs.db
+Desktop.ini
+.DS_Store
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+*.log
+
+# Node
+node_modules/
+dist/
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project specific
+backend.log
+*.csv.bak
